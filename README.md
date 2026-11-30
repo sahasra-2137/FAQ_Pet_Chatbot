@@ -1,8 +1,7 @@
 An FAQ based chatbot designed for pet store websites. The chatbot helps users with pet adoption,grooming,pet food recommendations,vetinary services,order tracking and general pet care 
 
 ## Live Demo 
-
-https://sahasra-2137.github.io/Codealpha_Tasks/Task2_FAQ_Pet/
+https://sahasra-2137.github.io/FAQ_Pet_Chatbot/
 
 ## Features :
 Semantic search using Transformers.js,
